@@ -1,0 +1,32 @@
+{
+  "n": 360,
+  "missing": {
+    "response_id": 0,
+    "question_id": 0,
+    "subgroup": 0,
+    "m1": 0,
+    "m2": 0,
+    "llm1": 0,
+    "llm2": 0,
+    "llm3": 0
+  },
+  "out_of_range": {
+    "m1": 0,
+    "m2": 0,
+    "llm1": 0,
+    "llm2": 0,
+    "llm3": 0
+  },
+  "output": "analysis/data/marking_data.csv",
+  "sha256": "3620A3F6EF4A6D6E9D38A7B996D8B7AAE7C1E2AEC5B430C18B4EF29FED5995CD",
+  "subgroup_counts": {
+    "short": 126,
+    "long": 121,
+    "medium": 113
+  },
+  "llm_means": {
+    "llm1": 3.4027777777777777,
+    "llm2": 3.4305555555555554,
+    "llm3": 3.375
+  }
+}

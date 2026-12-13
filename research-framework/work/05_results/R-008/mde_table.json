@@ -1,0 +1,26 @@
+{
+  "alpha_90ci": 0.9,
+  "power": 0.8,
+  "z_sum": 2.4864748605243863,
+  "formula": "MDE = (z0.95 + z0.80) * SE; SE from 90% CI half-width / 1.645",
+  "subgroups": [
+    {
+      "group": "long",
+      "n": 121,
+      "sd_diff": 0.9700213265526394,
+      "ci_halfwidth_90": 0.22719315892038278,
+      "mde_80pct": 0.34341038184720574,
+      "equivalent": false,
+      "p_holm": 0.5109332733426006
+    },
+    {
+      "group": "medium",
+      "n": 113,
+      "sd_diff": 0.932347302126495,
+      "ci_halfwidth_90": 0.21724462796115934,
+      "mde_80pct": 0.3283728304008485,
+      "equivalent": false,
+      "p_holm": 0.5109332733426006
+    }
+  ]
+}

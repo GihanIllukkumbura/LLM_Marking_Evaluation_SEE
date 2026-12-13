@@ -1,0 +1,17 @@
+{
+  "frozen_on": "2026-12-12",
+  "version": "1.0",
+  "provider_id": "opencode",
+  "model_id": "deepseek-v4.1-flash-free",
+  "model_ref": "opencode/deepseek-v4.1-flash-free",
+  "model_display_name": "DeepSeek V4.1 Flash Free",
+  "temperature": null,
+  "temperature_note": "Not exposed by the OpenCode agent-run interface (see DECISIONS.md D-004). Three independent fresh sessions are used and run-to-run agreement is measured (RQ3).",
+  "endpoint": "local OpenCode agent run (opencode run --model opencode/deepseek-v4.1-flash-free --format json)",
+  "prompt_file": "src/config/prompt_v1.0.md",
+  "rubric_file": "src/config/rubric_v1.0.md",
+  "scoring_scale": "integer 0-5",
+  "batch_size": 30,
+  "passes": 3,
+  "pass_seed": 2026
+}

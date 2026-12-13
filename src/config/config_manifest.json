@@ -1,0 +1,19 @@
+{
+  "frozen_on": "2026-12-12",
+  "version": "1.0",
+  "model_ref": "opencode/deepseek-v4.1-flash-free",
+  "files_sha256": {
+    "src/config/prompt_v1.0.md": "AD9B34E34722F883F9738C26A4225F615E7BFF0627EF22C531FB5350064BCDEF",
+    "src/config/rubric_v1.0.md": "009163167814E21F26063A7A81DE1DF029FCEC0B38540D1E202956E835BAB56B",
+    "src/config/model_config.json": "C0FA821ED0EFE732EE6071EAEEA804889DBDE131C038A339933FDDC83B75FA69"
+  },
+  "dataset_sha256": {
+    "analysis/data/mohler_asag_cleaned_oe.parquet": "F2AFF37D7A3C6E6A7267AFE0AB29CA4EBFBF90285B8EEA77B08DA9E1217376B0",
+    "research-framework/work/05_results/T-03/sample.csv": "306ECD4307D085F6D812C1281F9CC121748312931D4DD7E638C8D23F8E0BC3A6"
+  },
+  "notes": [
+    "D-003: model substituted for Claude.",
+    "D-004: temperature not exposed; three independent sessions used.",
+    "D-005: ethics/public-data gate, 20-item LLM pilot calibration, length-tercile subgroup, E11-E12 /2 rescale."
+  ]
+}

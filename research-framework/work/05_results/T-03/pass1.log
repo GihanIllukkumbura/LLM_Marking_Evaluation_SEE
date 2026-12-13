@@ -1,0 +1,14 @@
+360 items in 12 batches (batch_size=30)
+batch 1/12 attempt 1: got 30/30 rc=0 114.6s need=[]
+batch 2/12 attempt 1: got 30/30 rc=0 90.1s need=[]
+batch 3/12 attempt 1: got 30/30 rc=0 118.1s need=[]
+batch 4/12 attempt 1: got 30/30 rc=0 101.0s need=[]
+batch 5/12 attempt 1: got 30/30 rc=0 80.2s need=[]
+batch 6/12 attempt 1: got 30/30 rc=0 137.2s need=[]
+batch 7/12 attempt 1: got 30/30 rc=0 103.8s need=[]
+batch 8/12 attempt 1: got 30/30 rc=0 84.0s need=[]
+batch 9/12 attempt 1: got 30/30 rc=0 70.1s need=[]
+batch 10/12 attempt 1: got 30/30 rc=0 176.1s need=[]
+batch 11/12 attempt 1: got 30/30 rc=0 109.6s need=[]
+batch 12/12 attempt 1: got 30/30 rc=0 168.3s need=[]
+Wrote 360 scores to research-framework/work/05_results/T-03\pass1_scores.csv; unparsed=0

@@ -1,0 +1,30 @@
+{
+  "n": 360,
+  "seed": 2026,
+  "source": "analysis/data/mohler_asag_cleaned_oe.parquet",
+  "per_exam": {
+    "E01": 32,
+    "E02": 33,
+    "E03": 34,
+    "E04": 24,
+    "E05": 18,
+    "E06": 29,
+    "E07": 29,
+    "E08": 26,
+    "E09": 21,
+    "E10": 27,
+    "E11": 47,
+    "E12": 40
+  },
+  "subgroup_counts": {
+    "short": 126,
+    "long": 121,
+    "medium": 113
+  },
+  "length_tercile_edges": [
+    73.0,
+    130.0
+  ],
+  "score_rescale": "E11-E12 divided by 2 (0-10 -> 0-5)",
+  "output": "research-framework/work/05_results/T-03/sample.csv"
+}
